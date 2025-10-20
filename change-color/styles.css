@@ -1,0 +1,20 @@
+body{
+    margin: 0;
+    padding: 0;
+    min-width: 100vw;
+    min-height: 100vh;
+    display: grid;
+    align-items: center;
+    align-content: center;
+    justify-content: center;
+    justify-items: center;
+}
+#colorButton{
+    font-size: clamp(4vh, 5vw, 5vw);
+    width: max-content;
+    align-self: center;
+    min-height: 20vh;
+    min-width: 20vw;
+    max-width: 70vw;
+    aspect-ratio: 16 / 9;
+}
